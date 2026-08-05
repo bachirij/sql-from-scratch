@@ -1,0 +1,21 @@
+product_id,name,category,unit_price,in_stock
+1,Laptop Pro 15,Computers,1299.99,False
+2,Laptop Lite 13,Computers,749.0,True
+3,Mechanical Keyboard,Peripherals,89.99,True
+4,Wireless Mouse,Peripherals,39.99,True
+5,"27"" 4K Monitor",Peripherals,349.0,True
+6,Bluetooth Headphones,Audio,129.0,True
+7,Portable Speaker,Audio,79.99,True
+8,2m USB-C Cable,Accessories,12.99,False
+9,7-Port USB Hub,Accessories,34.99,False
+10,HD Webcam,Peripherals,59.99,True
+11,1TB SSD,Storage,89.99,True
+12,4TB Hard Drive,Storage,79.0,True
+13,65W Fast Charger,Accessories,29.99,True
+14,XL Mouse Pad,Accessories,19.99,False
+15,"10"" Tablet",Tablets,399.0,False
+16,Tablet Stylus,Tablets,49.99,True
+17,Wi-Fi 6 Router,Networking,119.0,True
+18,8-Port Switch,Networking,49.99,True
+19,Power Bank,Accessories,39.99,True
+20,LED Desk Lamp,Office,24.99,True
